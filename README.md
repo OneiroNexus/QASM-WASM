@@ -81,6 +81,8 @@ Known frontend finite-value, seed-domain and sampler-boundary limitations remain
 
 ## Attribution and reuse
 
-Code: [MIT](LICENSE). Paper and its figures: [CC BY 4.0](docs/PAPER_LICENSE.md).
+The [v0.2.0 software archive](https://doi.org/10.5281/zenodo.24064616) includes the reference runtime and the Revision 4 paper. The code, including the WebAssembly runtime, and repository documentation are licensed under [MIT](LICENSE) unless otherwise stated. The Revision 4 manuscript and its figures are [CC BY 4.0](docs/PAPER_LICENSE.md). Keep the applicable notices when reusing these materials.
 
-The manuscript discloses AI assistance separately from human authorship. No independent human peer review is claimed. `CITATION.cff` identifies the software; `.zenodo.json` supplies software metadata for GitHub archiving. A software DOI and any later paper DOI identify distinct records. A draft release is not a published archive.
+**Separate game engine.** All rights reserved in the separately maintained OneiroNexus game engine and proprietary integrations, subject to existing licences and agreements. This repository grants no additional rights in separate engine code, game assets or unpublished materials. Use of the reference runtime in a game does not extend its MIT licence to the rest of the game. References to Berends–Giele describe a comparison method. This DOI covers the QASM-WASM archive only.
+
+The manuscript discloses AI assistance separately from human authorship. No independent human peer review is claimed. `CITATION.cff` identifies the software. `.zenodo.json` supplies software metadata for GitHub archiving.
